@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# Except the folders we want
+!jni/
+!jni/**
+
+!santrope-tea-gtasa/
+!santrope-tea-gtasa/**
+
+# Ignore temporary / binary files just in case
+*.o
+*.so
+*.exe
+*.apk
